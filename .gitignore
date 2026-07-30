@@ -1,0 +1,9 @@
+# Arquivos compilados Java
+*.class
+
+# Pastas de saída comuns (VS Code / Maven / Gradle)
+bin/
+target/
+.settings/
+.classpath
+.project
