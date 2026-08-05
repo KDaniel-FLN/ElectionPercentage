@@ -7,7 +7,7 @@ public class ElectionPercentage {
         Scanner scanner = new Scanner(System.in);
 
         int totalVoters;
-        int blankVotes;
+        int blankVotes; 
         int nullVotes;
         int validVotes;
 
